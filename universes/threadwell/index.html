@@ -43,11 +43,12 @@ h1,h2{margin:0;font-weight:700;letter-spacing:-.01em;line-height:.95}h1{font-siz
 @media(max-width:760px){.doors{grid-template-columns:1fr;gap:12px}.door b{font-size:22px}#worlds{justify-content:flex-start;padding-top:76px}#worlds h2{font-size:36px}.door img{aspect-ratio:2.5;object-fit:cover;margin-bottom:8px}.door{padding-bottom:10px}}
 @media(max-height:720px) and (min-width:761px){.doors{grid-template-columns:repeat(2,minmax(0,330px));margin-bottom:14px}.door img{aspect-ratio:2.6;object-fit:cover}.door b{font-size:23px}.door{padding-bottom:10px}#worlds h2{font-size:42px}#worlds p{margin:10px 0 14px;font-size:16px}#worlds{padding-block:22px}}
 @media(max-height:480px){.doors{grid-template-columns:repeat(2,minmax(0,280px));gap:12px;margin-bottom:12px}.door img{aspect-ratio:3.4;object-fit:cover;margin-bottom:6px}.door b{font-size:19px}.door span{font-size:14px}.door{padding-bottom:8px}#worlds p{display:none}#worlds h2{font-size:28px;margin-bottom:8px}}
+#skip{position:fixed;right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));min-height:44px;padding:0 14px;font-size:15px;text-shadow:0 1px 5px #000;z-index:4}
 </style>
 <canvas tabindex="0" aria-label="The fight"></canvas>
 <div id="hud" hidden><div id="top"><span id="name"></span><div class="bar"><i class="late" id="late"></i><i id="core"></i></div><div id="seals"><i></i><i></i><i></i><i></i></div></div>
 <div id="me"><div class="bar"><i id="hp"></i></div><div class="bar"><i id="wa"></i></div><small id="foxsay"></small></div><div id="chain"></div><div id="aim" hidden></div><div id="mark" hidden></div></div>
-<div id="say" role="status"></div><div id="stick" hidden><i></i></div>
+<div id="say" role="status"></div><div id="stick" hidden><i></i></div><button id="skip" hidden>Skip</button>
 <div id="pad" hidden><div id="rest" aria-hidden="true">Move</div><button class="big" data-k="light" style="right:26px;bottom:34px">Strike</button><button data-k="heavy" style="right:124px;bottom:28px">Heavy</button><button data-k="jump" style="right:112px;bottom:108px">Jump</button><button data-k="dodge" style="right:32px;bottom:136px">Dodge</button><button class="less" data-k="line" style="right:204px;bottom:32px">Line</button><button class="less" data-k="tide" style="right:192px;bottom:106px">Wave</button><button class="less" data-k="fox" style="right:110px;bottom:190px">ICUFox</button><button class="less" data-k="guard" style="right:36px;bottom:220px">Block</button><button class="less" data-k="down" style="right:180px;bottom:180px">Down</button></div>
 <div id="side"><button id="pause" hidden>Pause</button><button id="mute">Sound is on</button></div>
 <div id="pins" hidden></div>
